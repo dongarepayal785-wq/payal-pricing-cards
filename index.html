@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow - Pricing Plans</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main>
+        <section class="pricing-section">
+
+            <h1>Choose Your Perfect Plan</h1>
+
+            <p class="subtitle">
+                Simple and flexible pricing for everyone.
+            </p>
+
+            <!-- Monthly and Yearly Toggle -->
+            <div class="billing-toggle">
+
+                <button
+                    type="button"
+                    id="monthly"
+                    class="active"
+                    aria-pressed="true">
+                    Monthly
+                </button>
+
+                <button
+                    type="button"
+                    id="yearly"
+                    aria-pressed="false">
+                    Yearly
+                </button>
+
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="pricing-container">
+
+                <!-- Starter Plan -->
+                <article class="card">
+
+                    <h2>Starter</h2>
+
+                    <p class="description">
+                        Perfect for beginners.
+                    </p>
+
+                    <p class="price"
+                       data-monthly="199"
+                       data-yearly="1910">
+                        ₹199
+                    </p>
+
+                    <p class="unit">per month</p>
+
+                    <ul>
+                        <li>Basic task management</li>
+                        <li>Up to 5 projects</li>
+                        <li>1 GB cloud storage</li>
+                        <li>Basic dashboard</li>
+                        <li>Email support</li>
+                    </ul>
+
+                    <button type="button" class="plan-button">
+                        Choose Starter
+                    </button>
+
+                </article>
+
+
+                <!-- Pro Plan -->
+                <article class="card popular">
+
+                    <span class="ribbon">POPULAR</span>
+
+                    <h2>Pro</h2>
+
+                    <p class="description">
+                        Perfect for professionals.
+                    </p>
+
+                    <p class="price"
+                       data-monthly="499"
+                       data-yearly="4790">
+                        ₹499
+                    </p>
+
+                    <p class="unit">per month</p>
+
+                    <ul>
+                        <li>Advanced task management</li>
+                        <li>Up to 50 projects</li>
+                        <li>10 GB cloud storage</li>
+                        <li>Team collaboration</li>
+                        <li>Priority support</li>
+                    </ul>
+
+                    <button type="button" class="plan-button">
+                        Choose Pro
+                    </button>
+
+                </article>
+
+
+                <!-- Team Plan -->
+                <article class="card">
+
+                    <span class="best-value">BEST VALUE</span>
+
+                    <h2>Team</h2>
+
+                    <p class="description">
+                        Perfect for growing teams.
+                    </p>
+
+                    <p class="price"
+                       data-monthly="999"
+                       data-yearly="9590">
+                        ₹999
+                    </p>
+
+                    <p class="unit">per month</p>
+
+                    <ul>
+                        <li>Unlimited projects</li>
+                        <li>Up to 20 team members</li>
+                        <li>100 GB cloud storage</li>
+                        <li>Advanced reports</li>
+                        <li>Dedicated support</li>
+                    </ul>
+
+                    <button type="button" class="plan-button">
+                        Choose Team
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>
